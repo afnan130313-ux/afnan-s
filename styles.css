@@ -1,0 +1,100 @@
+body { 
+  background-color: peachpuff;
+  font-family: "Helvetica", sans-serif;
+  margin: 20px;
+  padding: 20px;
+}
+
+h1 {
+  color: grey;
+  font-family: "Times New Roman", serif;
+  margin: 15px;
+  padding: 10px;
+}
+
+h2 {
+  font-family: "Times New Roman", serif;
+  margin: 15px;
+  padding: 10px;
+}
+
+h3 {
+  font-style: italic;
+  margin: 10px;
+  padding: 5px;
+  display: inline-block;
+}
+
+a {
+  color: slateblue;
+  margin: 5px;
+  padding: 5px;
+}
+
+nav ul {
+  background-color: sandybrown;
+  border-style: solid;
+  border-color: pink;
+  border-width: 10px;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+nav ul li {
+  list-style-type: none;
+  display: inline-block;
+  margin-right: 10px;
+  margin-left: 10px;
+  padding: 8px;
+  color: PapayaWhip;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: olive;
+  padding: 5px;
+}
+
+img {
+  border-radius: 30px;
+  margin: 15px;
+  padding: 5px;
+  display: inline-block;
+}
+
+
+/**********************************
+This section is for styling tables
+***********************************/
+
+table {
+  border: 1px solid HoneyDew;
+  border-collapse: collapse;
+  margin: 20px;
+  padding: 10px;
+  display: inline-block;
+}
+
+th, td {
+  border: 1px solid HoneyDew;
+  vertical-align: top;
+  padding: 10px;
+  text-align: left;
+}
+
+tr {
+  background-color: palegoldenrod;
+}
+
+th {
+  color: purple;
+  margin: 5px;
+}
+
+td {
+  color: purple;
+  margin: 5px;
+}
+
+/********************************/
